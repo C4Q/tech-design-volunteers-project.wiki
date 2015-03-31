@@ -18,5 +18,5 @@ http://www.cgdev.org/publication/we-just-ran-twenty-three-million-queries-world-
 - Census
 http://www.census.gov/en.html
 
--NYC Developer Portal
+- NYC Developer Portal
 http://developer.cityofnewyork.us/
