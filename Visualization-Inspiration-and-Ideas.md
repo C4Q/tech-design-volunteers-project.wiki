@@ -21,3 +21,6 @@ http://www.visualnews.com/category/visualization-2/
 
 - Broadway ave visualization - static
 http://www.dk-lab.com/nyc-data-visualization/
+
+- Subway use over time
+http://priorprobability.com/2015/01/29/nyc-subway-data-visualization/
