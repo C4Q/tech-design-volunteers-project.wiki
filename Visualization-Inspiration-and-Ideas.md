@@ -12,3 +12,6 @@ http://www.census.gov/dataviz/
 
 - Federal Reserve Bank of New York
 http://newyorkfed.org/data-and-statistics/data-visualization/
+
+- Day in the life of an NYC Taxi
+http://nyctaxi.herokuapp.com/
