@@ -18,3 +18,6 @@ http://nyctaxi.herokuapp.com/
 
 -Visual News
 http://www.visualnews.com/category/visualization-2/
+
+- Broadway ave visualization - static
+http://www.dk-lab.com/nyc-data-visualization/
