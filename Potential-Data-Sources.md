@@ -11,3 +11,6 @@ http://www.bls.gov/developers/home.htm
 
 - NYC Open Data
 https://nycopendata.socrata.com/
+
+- World Bank
+http://www.cgdev.org/publication/we-just-ran-twenty-three-million-queries-world-banks-website-working-paper-362
