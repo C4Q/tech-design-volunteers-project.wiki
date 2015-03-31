@@ -26,3 +26,8 @@ http://www.fastcodesign.com/3043091/infographic-of-the-day/massive-data-visualiz
 
 - Subway use over time
 http://priorprobability.com/2015/01/29/nyc-subway-data-visualization/
+
+- App that shows data over NYC subway map
+https://itunes.apple.com/us/app/tunnel-vision-nyc/id867860522?ls=1&mt=8
+
+http://www.fastcodesign.com/3030949/terminal-velocity/turn-nyc-subway-maps-into-interactive-data-visualizations-with-this-app
