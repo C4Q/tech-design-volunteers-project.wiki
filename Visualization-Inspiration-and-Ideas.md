@@ -7,5 +7,5 @@ http://data.fabernovel.com/nyc-subway/
 - Visualization of NYC Trees
 http://www.cloudred.com/labprojects/nyctrees/
 
-- Census visualisation examples
+- Census visualization examples
 http://www.census.gov/dataviz/
