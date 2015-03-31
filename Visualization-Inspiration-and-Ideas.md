@@ -22,5 +22,7 @@ http://www.visualnews.com/category/visualization-2/
 - Broadway ave visualization - static
 http://www.dk-lab.com/nyc-data-visualization/
 
+http://www.fastcodesign.com/3043091/infographic-of-the-day/massive-data-visualization-brings-nycs-busiest-street-to-life#6
+
 - Subway use over time
 http://priorprobability.com/2015/01/29/nyc-subway-data-visualization/
