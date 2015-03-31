@@ -1,0 +1,5 @@
+- NYTimes project showing murder in NYC
+http://projects.nytimes.com/crime/homicides/map
+
+- Exploring MTA Subway trip information
+http://data.fabernovel.com/nyc-subway/
