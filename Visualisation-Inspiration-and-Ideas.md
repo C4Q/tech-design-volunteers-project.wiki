@@ -3,3 +3,6 @@ http://projects.nytimes.com/crime/homicides/map
 
 - Exploring MTA Subway trip information
 http://data.fabernovel.com/nyc-subway/
+
+- Visualization of NYC Trees
+http://www.cloudred.com/labprojects/nyctrees/
