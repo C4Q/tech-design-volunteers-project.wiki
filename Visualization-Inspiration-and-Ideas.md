@@ -16,7 +16,7 @@ http://newyorkfed.org/data-and-statistics/data-visualization/
 - Day in the life of an NYC Taxi
 http://nyctaxi.herokuapp.com/
 
--Visual News
+- Visual News
 http://www.visualnews.com/category/visualization-2/
 
 - Broadway ave visualization - static
